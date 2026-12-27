@@ -28,7 +28,7 @@ const VedantKumar = {
     "Figma",
     "Linux",
   ],
-  Experience: ["Lync", "IFFCO"],
+  Experience: ["WeKnow Group", "Lync", "IFFCO"],
   Education: "KIIT University",
   contact: {
     email: "vedantkumar02@gmail.com",
